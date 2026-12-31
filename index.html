@@ -14,13 +14,13 @@
   .bar { height: 10px; background: #262633; border-radius: 99px; overflow: hidden; margin: 14px 0 6px; }
   .bar > div { height: 100%; background: linear-gradient(90deg, #4f7cff, #9b5cff); width: 0%; transition: width .4s; }
   .progress { text-align: center; font-size: 13px; color: #a7a7b8; margin-bottom: 16px; }
-  .slots { display: flex; flex-direction: column; gap: 9px; }
+  .slots { display: flex; flex-direction: column; gap: 9px; margin-top: 14px; }
   .slot { background: #1e1e2a; border: 1.5px solid #33334a; border-radius: 14px; padding: 12px 16px; min-height: 62px; display: flex; flex-direction: column; justify-content: center; }
   .slot.spin { border-color: #9b5cff; }
   .slot .name { font-size: 17px; font-weight: 650; line-height: 1.25; }
   .slot .series { font-size: 12.5px; color: #a7a7b8; margin-top: 2px; }
   .slot.empty .name { color: #6d6d80; font-weight: 400; }
-  .btn { display: block; width: 100%; margin-top: 16px; padding: 14px; font-size: 17px; font-weight: 700; border: none; border-radius: 14px; cursor: pointer; background: linear-gradient(90deg, #4f7cff, #9b5cff); color: #fff; }
+  .btn { display: block; width: 100%; margin-top: 2px; padding: 14px; font-size: 17px; font-weight: 700; border: none; border-radius: 14px; cursor: pointer; background: linear-gradient(90deg, #4f7cff, #9b5cff); color: #fff; }
   .btn:disabled { opacity: .5; cursor: default; }
   .row { display: flex; gap: 9px; margin-top: 10px; }
   .btn2 { flex: 1; padding: 10px; font-size: 13.5px; font-weight: 600; border-radius: 11px; border: 1px solid #33334a; background: #1e1e2a; color: #d8d8e4; cursor: pointer; }
@@ -58,8 +58,8 @@
     <div class="bar"><div id="barfill"></div></div>
     <div class="progress" id="progress"></div>
     <div class="sizes"><span class="lbl">Tirar:</span><button class="sz" data-n="1">1</button><button class="sz" data-n="3">3</button><button class="sz on" data-n="5">5</button><button class="sz" data-n="10">10</button><button class="sz" data-n="25">25</button><button class="sz" data-n="50">50</button></div>
-    <div class="slots" id="slots"></div>
     <button class="btn" id="btn">🎲 ¡Sacar 5!</button>
+    <div class="slots" id="slots"></div>
     <div id="sync"></div>
     <div class="row">
       <button class="btn2" id="undo">↩️ Deshacer último sorteo</button>
